@@ -1,0 +1,61 @@
+{
+  "stage_id": "0952F_R8_WORKBENCH_RENDER_BLOCK_REGISTRY_READONLY_SMOKE",
+  "final_status": "PASS",
+  "recommended_next_stage": "0952F_R9_WORKBENCH_RENDER_BLOCK_REGISTRY_READONLY_SEAL",
+  "scope": {
+    "implementation_type": "readonly_smoke",
+    "frontend_business_files_modified": false,
+    "backend_runtime_modified": false,
+    "endpoint_created": false,
+    "server_deploy": false
+  },
+  "smoke_targets": {
+    "runRenderBlockSmokeFixture": "PASS",
+    "legacy_card_count_before": 12,
+    "legacy_card_count_after_old_card_updates": 13,
+    "smoke_rendered_top_level_blocks": 11,
+    "smoke_render_block_nodes_including_nested": 13,
+    "action_buttons": 3,
+    "action_log_length_after_click": 1,
+    "append_action_events_after_click": 1,
+    "block_type_coverage": [
+      "heading",
+      "paragraph",
+      "markdown",
+      "list",
+      "table",
+      "evidence",
+      "review_gate",
+      "action_bar",
+      "legacy_card",
+      "card_grid",
+      "debug"
+    ],
+    "card_updates_original_path": "PASS",
+    "card_updates_legacy_card_mapping": "PASS",
+    "card_updates_card_grid_mapping": "PASS",
+    "action_bar_dry_run_only": "PASS",
+    "unknown_block_debug_fallback": "PASS",
+    "dangerous_markdown_safety": "PASS",
+    "dangerous_pattern_found": false,
+    "script_executed": false,
+    "network_call_count": 0
+  },
+  "safety_flags": {
+    "provider_called": false,
+    "memory_read": false,
+    "memory_write": false,
+    "feishu_write": false,
+    "formal_scoring": false,
+    "formal_export": false,
+    "endpoint_created": false,
+    "server_deploy": false
+  },
+  "validation": {
+    "py_compile": "PASS",
+    "validator_no_arg": "PASS",
+    "validator_root": "PASS",
+    "node_smoke": "PASS",
+    "zip_manifest_alignment": "PASS"
+  }
+}

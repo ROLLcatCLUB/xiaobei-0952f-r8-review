@@ -1,0 +1,46 @@
+{
+  "stage_id": "0952F_R8_WORKBENCH_RENDER_BLOCK_REGISTRY_READONLY_SMOKE",
+  "final_status": "PASS",
+  "recommended_next_stage": "0952F_R9_WORKBENCH_RENDER_BLOCK_REGISTRY_READONLY_SEAL",
+  "repo_validation_entries": [
+    "frontend/workbench/index.html",
+    "frontend/workbench/workbench_dynamic_cards_v1.js",
+    "frontend/workbench/workbench_agent_runtime_client_v1.js",
+    "frontend/workbench/workbench_message_renderer_v1.js",
+    "frontend/workbench/workbench_markdown_engine_adapter_070H.js",
+    "frontend/workbench/workbench_markdown_renderer_v1.js",
+    "docs/audit/workbench_render_block_registry_readonly_apply_0952F_R7_report.md",
+    "docs/foundation/workbench_render_block_registry_readonly_apply_0952F_R7_result.json",
+    "scripts/validate_workbench_render_block_registry_readonly_apply_0952F_R7.py",
+    "docs/audit/workbench_render_block_registry_readonly_smoke_0952F_R8_report.md",
+    "docs/foundation/workbench_render_block_registry_readonly_smoke_0952F_R8_result.json",
+    "scripts/validate_workbench_render_block_registry_readonly_smoke_0952F_R8.py"
+  ],
+  "zip_entries": [
+    "docs/audit/workbench_render_block_registry_readonly_smoke_0952F_R8_report.md",
+    "docs/audit_packages/workbench_render_block_registry_readonly_smoke_0952F_R8_manifest.json",
+    "docs/foundation/workbench_render_block_registry_readonly_smoke_0952F_R8_result.json",
+    "frontend/workbench/workbench_agent_runtime_client_v1.js",
+    "frontend/workbench/workbench_dynamic_cards_v1.js",
+    "frontend/workbench/workbench_markdown_engine_adapter_070H.js",
+    "frontend/workbench/workbench_markdown_renderer_v1.js",
+    "frontend/workbench/workbench_message_renderer_v1.js",
+    "scripts/validate_workbench_render_block_registry_readonly_smoke_0952F_R8.py"
+  ],
+  "zip_rules": {
+    "no_absolute_paths": true,
+    "no_backslashes": true,
+    "no_parent_paths": true,
+    "manifest_must_match_zip_exactly": true
+  },
+  "safety_flags": {
+    "provider_called": false,
+    "memory_read": false,
+    "memory_write": false,
+    "feishu_write": false,
+    "formal_scoring": false,
+    "formal_export": false,
+    "endpoint_created": false,
+    "server_deploy": false
+  }
+}

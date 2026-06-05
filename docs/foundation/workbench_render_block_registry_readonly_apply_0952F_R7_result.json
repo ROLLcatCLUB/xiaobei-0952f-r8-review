@@ -1,0 +1,69 @@
+{
+  "stage_id": "0952F_R7_WORKBENCH_RENDER_BLOCK_REGISTRY_READONLY_APPLY",
+  "final_status": "PASS",
+  "recommended_next_stage": "0952F_R8_WORKBENCH_RENDER_BLOCK_REGISTRY_READONLY_SMOKE",
+  "scope": {
+    "implementation_type": "readonly_frontend_apply",
+    "frontend_runtime_files_modified": [
+      "frontend/workbench/workbench_dynamic_cards_v1.js",
+      "frontend/workbench/workbench_agent_runtime_client_v1.js"
+    ],
+    "backend_runtime_modified": false,
+    "index_html_modified": false
+  },
+  "capabilities": {
+    "can_render_card_updates": true,
+    "can_render_blocks": true,
+    "can_render_blocks_mode": "additive_readonly"
+  },
+  "render_blocks": {
+    "entrypoints": [
+      "blockRendererRegistry",
+      "renderBlock(block, context)",
+      "renderBlocks(render_blocks, target)"
+    ],
+    "block_type_whitelist": [
+      "heading",
+      "paragraph",
+      "markdown",
+      "list",
+      "table",
+      "evidence",
+      "review_gate",
+      "action_bar",
+      "legacy_card",
+      "card_grid",
+      "debug"
+    ],
+    "unknown_block_behavior": "debug_warning_readonly",
+    "smoke_fixture": "window.XIAOBEI_DYNAMIC_CARDS_V1.runRenderBlockSmokeFixture()"
+  },
+  "compatibility": {
+    "card_updates_original_path_preserved": true,
+    "card_updates_to_legacy_card_mapper": "cardUpdateToLegacyBlock(update)",
+    "card_updates_to_card_grid_mapper": "cardUpdatesToCardGridBlock(updates)",
+    "legacy_card_is_additive": true
+  },
+  "action_bar": {
+    "visible_buttons": true,
+    "writes_real_data": false,
+    "event_log": "window.XIAOBEI_RENDER_BLOCK_ACTION_EVENT_LOG_0952F_R7",
+    "runtime_patch": "append_action_events_only"
+  },
+  "safety_flags": {
+    "provider_called": false,
+    "memory_read": false,
+    "memory_write": false,
+    "feishu_write": false,
+    "formal_scoring": false,
+    "formal_export": false,
+    "endpoint_created": false,
+    "server_deploy": false
+  },
+  "validation": {
+    "py_compile": "PASS",
+    "validator_no_arg": "PASS",
+    "validator_root": "PASS",
+    "zip_manifest_alignment": "PASS"
+  }
+}
